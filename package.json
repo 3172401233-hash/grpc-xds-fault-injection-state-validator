@@ -1,0 +1,12 @@
+{
+  "name": "grpc-xds-fault-injection-state-validator",
+  "version": "1.0.0",
+  "description": "本地模拟 xDS 故障注入（abort/delay）与 filter chain 的状态机，不连接控制面",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
